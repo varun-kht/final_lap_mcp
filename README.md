@@ -187,8 +187,7 @@ For a ~4-minute live hack demo, see [demo/DEMO_SCRIPT.md](demo/DEMO_SCRIPT.md). 
 | GET | `/auth/github/callback` | OAuth callback |
 | GET | `/api/repos` | List user repos (JWT) |
 | GET | `/api/repos/:owner/:repo/pulls` | List open PRs (JWT) |
-| POST | `/api/trigger-review` | Manually trigger review (JWT) |
-
+| POST | `/api/trigger-review` | Manually trigger review (JWT) 
 ---
 
 ## AI Review Pipeline
